@@ -531,6 +531,34 @@ productos:
     resumen: "Anillo dosificador de 51 mm que se coloca sobre el cacillo para que no se caiga café al echarlo o removerlo."
     guia: guias/accesorios-cafetera-espresso
 
+  # Precio de referencia: Kelkoo.es (Carrefour y PcComponentes), 30-11-2026.
+  - id: melitta-cremio-ii
+    nombre: "Melitta Cremio II espumador de leche"
+    marca: "Melitta"
+    categoria: accesorio
+    gama: media
+    precio: 80
+    relevancia: 52
+    anadido: 2026-11-30
+    buscar: "Melitta Cremio II espumador"
+    icono: espumador
+    resumen: "Espumador automático con tres cabezales intercambiables, espuma fría o caliente y jarra, tapa y batidor aptos para lavavajillas."
+    guia: guias/mejores-espumadores-de-leche
+
+  # Precio de referencia: PcComponentes, noviembre de 2026. Capacidades y potencia de su ficha.
+  - id: severin-spuma-700-plus
+    nombre: "Severin SM 3587 Spuma 700 Plus"
+    marca: "Severin"
+    categoria: accesorio
+    gama: alta
+    precio: 155
+    relevancia: 50
+    anadido: 2026-11-30
+    buscar: "Severin SM 3587 Spuma 700 Plus"
+    icono: espumador
+    resumen: "Espumador de inducción con jarra de acero apta para lavavajillas: espuma hasta 350 ml o calienta hasta 700 ml, con temperatura regulable."
+    guia: guias/mejores-espumadores-de-leche
+
   # --- Café en grano ---
   - id: novell-natural-arabica
     nombre: "Novell 100% arábica natural en grano"
