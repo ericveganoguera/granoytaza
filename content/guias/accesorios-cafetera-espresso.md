@@ -27,7 +27,7 @@ Si solo vas a comprar una cosa, que sea el molinillo. Si ya lo tienes, un prensa
 
 **¿Buscas un regalo?** Tengo una guía de [regalos para amantes del café]({{base}}/guias/regalos-para-cafeteros/) por presupuesto, con lo que uso yo.
 
-**¿Esperas al Black Friday o al Cyber Monday?** Los accesorios también bajan. Mira qué vigilar en las [ofertas de cafeteras del Black Friday y Cyber Monday]({{base}}/guias/black-friday-cafeteras/).
+**¿Esperas a las rebajas?** Mira qué vigilar y cómo saber si el descuento es real en las [ofertas de cafeteras de Navidad y rebajas]({{base}}/guias/black-friday-cafeteras/).
 
 ## Primero: ¿de cuántos milímetros es tu portafiltro?
 
