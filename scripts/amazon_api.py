@@ -9,6 +9,7 @@ Credenciales (variables de entorno; en GitHub van como "secrets"):
 Uso:
   python3 scripts/amazon_api.py              -> escribe data/amazon.json
   python3 scripts/amazon_api.py --comprobar  -> solo comprueba si tu cuenta tiene acceso
+  python3 scripts/amazon_api.py --comprobar --ventas 7  -> además calcula cuántas ventas faltan
 
 Sin credenciales o sin acceso, termina sin error y la web usa los rangos de precio.
 """
@@ -114,20 +115,56 @@ def explain(err):
     return f"Respuesta inesperada de Amazon: {txt[:300]}"
 
 
+def ventas_que_faltan():
+    """Lee --ventas N (artículos enviados en los últimos 30 días, del informe de Afiliados)."""
+    if "--ventas" not in sys.argv:
+        return None
+    try:
+        n = int(sys.argv[sys.argv.index("--ventas") + 1])
+    except (IndexError, ValueError):
+        return None
+    return n
+
+
+def resumen_ventas(tiene_acceso):
+    n = ventas_que_faltan()
+    print()
+    if n is None:
+        print("ℹ️ La API de Amazon no dice cuántas ventas llevas. Para calcular cuántas te faltan, "
+              "lanza esta comprobación indicando los artículos enviados de los últimos 30 días "
+              "(Afiliados → Informes → Ingresos)."); return
+    faltan = max(0, 10 - n)
+    print(f"📦 Ventas cualificadas en los últimos 30 días (según lo que has indicado): {n} de 10.")
+    if faltan:
+        print(f"➡️ Te faltan {faltan} para cumplir el requisito.")
+    elif not tiene_acceso:
+        print("➡️ Por número ya cumples el requisito, pero Amazon aún no te da acceso. "
+              "Solo cuentan los artículos ya enviados, y el informe y el acceso pueden tardar en actualizarse. "
+              "Vuelve a comprobarlo en un par de días.")
+    else:
+        print("➡️ Cumples el requisito.")
+
+
 def comprobar():
+    acceso = False
     try:
         token = get_token()
     except Exception as e:  # noqa: BLE001
-        print("❌", explain(e)); return 0
+        print("❌", explain(e)); resumen_ventas(False); return 0
     if not token:
         print("❌ No hay credenciales. Añade AMAZON_CREDENTIAL_ID y AMAZON_CREDENTIAL_SECRET como secrets del repositorio.")
         return 0
+    print("✅ Credenciales correctas: Amazon ha dado un token de acceso.")
     try:
         resp = call(token, "searchItems", {"keywords": "cafetera", "itemCount": 1, "resources": RESOURCES})
         found = items_of(resp)
+        acceso = True
         print("✅ Acceso correcto a la API de Amazon.", f"Ejemplo: {extract(found[0])['titulo']}" if found else "")
     except Exception as e:  # noqa: BLE001
         print("❌", explain(e))
+        if isinstance(e, ApiError):
+            print(f"\nRespuesta literal de Amazon (HTTP {e.status}):\n{e.body[:600]}")
+    resumen_ventas(acceso)
     return 0
 
 
