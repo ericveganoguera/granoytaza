@@ -2,6 +2,13 @@ name: Comprobar acceso a la API de Amazon
 
 on:
   workflow_dispatch:
+    inputs:
+      ventas:
+        description: "Artículos enviados en los últimos 30 días (Afiliados → Informes → Ingresos). Déjalo vacío si no lo sabes."
+        required: false
+        default: ""
+  schedule:
+    - cron: "17 7 * * *"  # cada día a las 8:17 (hora peninsular en invierno)
 
 permissions:
   contents: read
@@ -20,4 +27,10 @@ jobs:
           AMAZON_CREDENTIAL_ID: ${{ secrets.AMAZON_CREDENTIAL_ID }}
           AMAZON_CREDENTIAL_SECRET: ${{ secrets.AMAZON_CREDENTIAL_SECRET }}
           AMAZON_CREDENTIAL_VERSION: ${{ secrets.AMAZON_CREDENTIAL_VERSION }}
-        run: python scripts/amazon_api.py --comprobar | tee -a "$GITHUB_STEP_SUMMARY"
+          VENTAS: ${{ inputs.ventas }}
+        run: |
+          if [ -n "$VENTAS" ]; then
+            python scripts/amazon_api.py --comprobar --ventas "$VENTAS" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            python scripts/amazon_api.py --comprobar | tee -a "$GITHUB_STEP_SUMMARY"
+          fi

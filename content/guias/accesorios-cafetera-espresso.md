@@ -97,6 +97,8 @@ Yo uso un espumador eléctrico [BURNNOVE](amazon-dp:B0BRHVDLSX). Me resulta más
 
 Si prefieres la jarra, busca una de acero inoxidable de unos 350 ml, suficiente para una o dos tazas.
 
+Si dudas entre modelos de espumador, los comparo en la [guía de espumadores de leche eléctricos]({{base}}/guias/mejores-espumadores-de-leche/).
+
 ## 5. Una báscula con temporizador
 
 Pesar el café y medir el tiempo es la forma más fácil de que el café de mañana salga igual que el de hoy. Con una báscula sabes cuántos gramos pones en el cacillo y cuánto café sale en la taza.
