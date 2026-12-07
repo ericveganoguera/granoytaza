@@ -137,9 +137,9 @@ Si la cafetera ya ha dejado de sacar agua o gotea donde no debe, tienes las comp
 
 ## Preguntas frecuentes
 
-### ¿Por qué gotea la cafetera después de usarla?
+### ¿El goteo al terminar significa que hay que descalcificar?
 
-En las cafeteras de brazo baratas es normal. Al terminar queda presión y agua en el circuito, y como no tienen la válvula de tres vías de las máquinas más caras, esa agua sale poco a poco por el grupo. Por eso, si quitas el portafiltro enseguida, cae café y queda agua encima de la pastilla. Basta con esperar un poco. Otra cosa es que pierda agua **por debajo** de la cafetera: eso no es normal y conviene revisarlo.
+No necesariamente. En las cafeteras de brazo baratas, sin válvula de tres vías, es normal que gotee unos segundos al terminar. Descalcifica si gotea también con la cafetera apagada o si sale menos agua que antes. Lo explico a fondo en [por qué gotea la cafetera al terminar]({{base}}/blog/cafetera-gotea-despues-de-usarla/). Otra cosa es que pierda agua **por debajo** de la cafetera: eso no es normal y conviene revisarlo.
 
 ### ¿Mi cafetera pierde agua por debajo, qué hago?
 

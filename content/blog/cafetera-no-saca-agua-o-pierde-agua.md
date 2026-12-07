@@ -83,9 +83,9 @@ No la abras si está en garantía: la perderías. En España, la garantía legal
 
 Lo más habitual es que la bomba esté aspirando aire: el depósito está mal encajado, vacío, o el circuito se ha quedado con aire. Recoloca el depósito y purga por el vaporizador. Si sigue igual, puede ser cal o una avería de la bomba.
 
-### ¿Es normal que la cafetera gotee después de hacer café?
+### ¿Y si solo gotea al terminar el café?
 
-En las cafeteras de brazo de entrada, sí. Queda presión en el portafiltro y sigue cayendo agua un rato. Si el agua aparece debajo de la cafetera y no en la bandeja, ya no es normal.
+En las cafeteras de brazo de entrada, sí. Queda presión en el portafiltro y sigue cayendo agua un rato. Si el agua aparece debajo de la cafetera y no en la bandeja, ya no es normal. Tienes la explicación completa en [por qué gotea la cafetera de brazo al terminar]({{base}}/blog/cafetera-gotea-despues-de-usarla/).
 
 ### ¿Merece la pena reparar una cafetera barata?
 
