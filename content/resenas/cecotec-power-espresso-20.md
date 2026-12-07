@@ -56,7 +56,7 @@ Todo junto lleva unos pocos minutos. Es más tiempo que con una cápsula, pero e
 
 **Hace bastante ruido y vibra.** Mientras saca el café, la bomba suena fuerte y la cafetera vibra. A mí nunca se me ha movido de su sitio, pero si madrugas antes que el resto de la casa, lo vas a notar.
 
-**Gotea después de usarla.** Al terminar, sigue cayendo agua un rato. Si quito el portafiltro enseguida, cae un hilo de café sobrante y dentro queda agua por encima del café usado. Mi solución es sencilla: esperar un poco antes de sacar el portafiltro. Es habitual en cafeteras de este precio, que no tienen la válvula que en las máquinas más caras libera la presión al terminar.
+**Gotea después de usarla.** Al terminar, sigue cayendo agua un rato. Si quito el portafiltro enseguida, cae un hilo de café sobrante y dentro queda agua por encima del café usado. Mi solución es sencilla: esperar un poco antes de sacar el portafiltro. Es habitual en cafeteras de este precio, que no tienen la válvula que en las máquinas más caras libera la presión al terminar. Lo explico a fondo en [por qué gotea la cafetera al terminar]({{base}}/blog/cafetera-gotea-despues-de-usarla/).
 
 **No caben vasos altos.** El espacio bajo el portafiltro es justo para tazas normales. Si te gustan los latte macchiato en vaso alto, tendrás que usar una taza y pasarlo después.
 
