@@ -68,7 +68,7 @@ Si te pica la curiosidad por el café, o buscas un regalo para alguien cafetero,
 - **100% arábica si te gusta suave y aromático.** Las mezclas con robusta dan más cuerpo, más amargor y más cafeína.
 - **Tueste medio u oscuro para café con leche.** Aguantan bien la leche sin que el café desaparezca.
 - **Mira la fecha de tueste si la tiene**, y compra la cantidad que vayas a gastar en tres o cuatro semanas.
-- **Guárdalo bien cerrado**, en un recipiente hermético, lejos de la luz y del calor. Nunca en la nevera.
+- **Guárdalo bien cerrado**, en un recipiente hermético, lejos de la luz y del calor. Nunca en la nevera. Lo explico en [cómo conservar el café en grano]({{base}}/blog/como-conservar-el-cafe-en-grano/).
 
 ::: productos
 - id: novell-natural-arabica

@@ -572,6 +572,30 @@ productos:
     guia: guias/mejores-espumadores-de-leche
 
   # --- Café en grano ---
+  - id: airscape-bote-cafe
+    nombre: "Airscape bote para café de acero inoxidable (500 g)"
+    marca: "Airscape"
+    categoria: accesorio
+    gama: media
+    precio: 50
+    relevancia: 52
+    anadido: 2026-12-14
+    buscar: "Airscape bote cafe acero inoxidable 500 g"
+    resumen: "Bote para café con tapa émbolo: baja hasta el grano y expulsa el aire por una válvula."
+    guia: blog/como-conservar-el-cafe-en-grano
+
+  - id: delonghi-dlsc063
+    nombre: "De'Longhi DLSC063 recipiente de café al vacío"
+    marca: "De'Longhi"
+    categoria: accesorio
+    gama: basica
+    precio: 28
+    relevancia: 50
+    anadido: 2026-12-14
+    buscar: "DeLonghi DLSC063 recipiente cafe vacio"
+    resumen: "Bote al vacío de acero inoxidable de 1,3 litros con indicador de fecha."
+    guia: blog/como-conservar-el-cafe-en-grano
+
   - id: novell-natural-arabica
     nombre: "Novell 100% arábica natural en grano"
     marca: "Novell"

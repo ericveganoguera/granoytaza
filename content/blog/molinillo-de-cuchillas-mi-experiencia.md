@@ -42,7 +42,7 @@ Las muelas trituran el grano entre dos piezas de acero, una fija y otra que gira
 
 ## Cómo le saco partido
 
-- **Muele solo lo que vas a usar.** Una dosis cada vez, justo antes de preparar el café.
+- **Muele solo lo que vas a usar.** Una dosis cada vez, justo antes de preparar el café. El resto del grano, bien cerrado: te cuento cómo en [cómo conservar el café en grano]({{base}}/blog/como-conservar-el-cafe-en-grano/).
 - **Remueve el café en el portafiltro antes de prensarlo.** Yo uso unas varillas finas para deshacer los grumos y que quede uniforme.
 - **Limpia el molinillo a menudo** con un pincel seco: los restos de café viejo dan sabor rancio. No uses agua en las muelas.
 
