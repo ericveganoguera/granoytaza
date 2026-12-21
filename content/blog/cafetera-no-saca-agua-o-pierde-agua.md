@@ -68,7 +68,7 @@ Desenchufa la cafetera y no la uses si:
 - la bomba suena pero no sale agua por ningún sitio después de las comprobaciones de arriba,
 - huele a quemado o salta el diferencial de casa.
 
-No la abras si está en garantía: la perderías. En España, la garantía legal es de tres años para lo comprado desde 2022, así que busca la factura antes de darla por perdida.
+No la abras si está en garantía: la perderías. En España, la garantía legal es de tres años para lo comprado desde 2022, así que busca la factura antes de darla por perdida. Lo explico con más detalle, junto con lo que me han durado mis cafeteras, en [cuánto dura una cafetera de brazo barata]({{base}}/blog/cuanto-dura-una-cafetera-de-brazo/).
 
 ## Cómo evitar que te pase
 

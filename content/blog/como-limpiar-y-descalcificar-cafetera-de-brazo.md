@@ -159,6 +159,7 @@ Sí, pero menos a menudo. Las jarras filtrantes reducen la cal, no la eliminan d
 
 ## Si te interesa, mira también
 
+- [¿Cuánto dura una cafetera de brazo barata? Lo que me han durado las mías]({{base}}/blog/cuanto-dura-una-cafetera-de-brazo/)
 - [Cecotec Power Espresso 20: mi experiencia tras un año]({{base}}/resenas/cecotec-power-espresso-20/)
 - [Cecotec Power Espresso 20 vs CREATE Thera Retro: he tenido las dos]({{base}}/guias/cecotec-power-espresso-20-vs-create-thera-retro/)
 - [Cómo hacer un buen espresso en casa]({{base}}/blog/como-hacer-espresso-en-casa/)
